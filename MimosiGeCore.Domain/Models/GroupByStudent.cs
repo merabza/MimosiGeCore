@@ -52,7 +52,14 @@ public sealed class GroupByStudent
     /// </summary>
     public string? Note { get; set; }
 
+    /// <summary>
+    ///     ბრძანების ხაზი, რომელმაც სტრიქონი შექმნა (ჯგუფების რეჟიმში ცარიელია)
+    /// </summary>
+    public int? GroupOrderStudentId { get; set; }
+
     public Group Group { get; set; } = null!;
+
+    public GroupOrderStudent? GroupOrderStudent { get; set; }
 
     public StudentContract StudentContract { get; set; } = null!;
 

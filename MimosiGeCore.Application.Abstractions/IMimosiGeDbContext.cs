@@ -19,6 +19,12 @@ public interface IMimosiGeDbContext
     DbSet<ErrorLogText> ErrorLogTexts { get; }
     DbSet<GeoMonth> GeoMonths { get; }
     DbSet<GroupDayTimePlace> GroupDayTimePlaces { get; }
+    DbSet<GroupOrderDayTimePlace> GroupOrderDayTimePlaces { get; }
+    DbSet<GroupOrderNumber> GroupOrderNumbers { get; }
+    DbSet<GroupOrderStudent> GroupOrderStudents { get; }
+    DbSet<GroupOrderTeacher> GroupOrderTeachers { get; }
+    DbSet<GroupOrder> GroupOrders { get; }
+    DbSet<GroupOrdersMode> GroupOrdersMode { get; }
     DbSet<GroupSize> GroupSizes { get; }
     DbSet<Group> Groups { get; }
     DbSet<GroupByStudent> GroupsByStudents { get; }

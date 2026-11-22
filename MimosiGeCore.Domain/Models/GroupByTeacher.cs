@@ -31,7 +31,14 @@ public sealed class GroupByTeacher
     /// </summary>
     public DateTime? EndDate { get; set; }
 
+    /// <summary>
+    ///     ბრძანების ხაზი, რომელმაც სტრიქონი შექმნა (ჯგუფების რეჟიმში ცარიელია)
+    /// </summary>
+    public int? GroupOrderTeacherId { get; set; }
+
     public Group Group { get; set; } = null!;
+
+    public GroupOrderTeacher? GroupOrderTeacher { get; set; }
 
     public TeacherSalaryScheme SalaryScheme { get; set; } = null!;
 

@@ -41,7 +41,14 @@ public sealed class GroupDayTimePlace
     /// </summary>
     public DateTime? EndDate { get; set; }
 
+    /// <summary>
+    ///     ბრძანების ხაზი, რომელმაც სტრიქონი შექმნა (ჯგუფების რეჟიმში ცარიელია)
+    /// </summary>
+    public int? GroupOrderDayTimePlaceId { get; set; }
+
     public Group Group { get; set; } = null!;
+
+    public GroupOrderDayTimePlace? GroupOrderDayTimePlace { get; set; }
 
     public LessonStartTime LessonStartTime { get; set; } = null!;
 
