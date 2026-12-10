@@ -29,6 +29,7 @@ public interface IMimosiGeDbContext
     DbSet<Group> Groups { get; }
     DbSet<GroupByStudent> GroupsByStudents { get; }
     DbSet<GroupByTeacher> GroupsByTeachers { get; }
+    DbSet<Holiday> Holidays { get; }
     DbSet<Human> Humans { get; }
     DbSet<LessonStatus> LessonStatuses { get; }
     DbSet<Lesson> Lessons { get; }
@@ -40,8 +41,11 @@ public interface IMimosiGeDbContext
     DbSet<RsCountry> RsCountries { get; }
     DbSet<RsQuoteType> RsQuoteTypes { get; }
     DbSet<SalaryHeader> SalaryHeaders { get; }
+    DbSet<SalaryHeaderOrder> SalaryHeaderOrders { get; }
     DbSet<SalaryLine> SalaryLines { get; }
     DbSet<SalaryLineDetail> SalaryLinesDetails { get; }
+    DbSet<SalaryOrderNumber> SalaryOrderNumbers { get; }
+    DbSet<SalaryOrder> SalaryOrders { get; }
     DbSet<SalaryPartType> SalaryPartTypes { get; }
     DbSet<SalaryPart> SalaryParts { get; }
     DbSet<StudentContractDetail> StudentContractDetails { get; }
