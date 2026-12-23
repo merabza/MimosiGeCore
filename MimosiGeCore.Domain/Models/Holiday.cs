@@ -30,6 +30,16 @@ public sealed class Holiday : IDataType
     /// </summary>
     public DateTime? ValidTo { get; set; }
 
+    /// <summary>
+    ///     ოფიციალური დასვენება (შრომის კოდექსის უქმე დღე)
+    /// </summary>
+    public bool IsOfficial { get; set; }
+
+    /// <summary>
+    ///     ცენტრის („ჩვენი“) დასვენება: ხელფასის სამუშაო დღეებს მხოლოდ ასეთი დღე აკლდება
+    /// </summary>
+    public bool IsOwn { get; set; } = true;
+
     public int Id { get; set; }
 
     [NotMapped] public string? Key => null;
@@ -49,6 +59,8 @@ public sealed class Holiday : IDataType
         HolidayDate = other.HolidayDate;
         IsYearly = other.IsYearly;
         ValidTo = other.ValidTo;
+        IsOfficial = other.IsOfficial;
+        IsOwn = other.IsOwn;
         return true;
     }
 
@@ -56,7 +68,13 @@ public sealed class Holiday : IDataType
     {
         return new Holiday
         {
-            Id = Id, HolidayName = HolidayName, HolidayDate = HolidayDate, IsYearly = IsYearly, ValidTo = ValidTo
+            Id = Id,
+            HolidayName = HolidayName,
+            HolidayDate = HolidayDate,
+            IsYearly = IsYearly,
+            ValidTo = ValidTo,
+            IsOfficial = IsOfficial,
+            IsOwn = IsOwn
         };
     }
 }

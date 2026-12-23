@@ -56,6 +56,9 @@ public interface IMimosiGeDbContext
     DbSet<TeacherSalaryScheme> TeacherSalarySchemes { get; }
     DbSet<LessonStartTime> LessonStartTimes { get; }
     DbSet<WeekDay> WeekDays { get; }
+    DbSet<WeekDaysOrderDay> WeekDaysOrderDays { get; }
+    DbSet<WeekDaysOrderNumber> WeekDaysOrderNumbers { get; }
+    DbSet<WeekDaysOrder> WeekDaysOrders { get; }
     DbSet<WorkHourGroup> WorkHourGroups { get; }
     DbSet<WorkHour> WorkHours { get; }
 }

@@ -28,7 +28,9 @@ public sealed class HolidayTests
             HolidayName = "აღდგომა",
             HolidayDate = new DateTime(2027, 5, 2, 0, 0, 0, DateTimeKind.Unspecified),
             IsYearly = false,
-            ValidTo = new DateTime(2027, 12, 31, 0, 0, 0, DateTimeKind.Unspecified)
+            ValidTo = new DateTime(2027, 12, 31, 0, 0, 0, DateTimeKind.Unspecified),
+            IsOfficial = true,
+            IsOwn = false
         };
     }
 
@@ -98,6 +100,19 @@ public sealed class HolidayTests
         Assert.Equal(new DateTime(2027, 5, 2, 0, 0, 0, DateTimeKind.Unspecified), holiday.HolidayDate);
         Assert.False(holiday.IsYearly);
         Assert.Equal(new DateTime(2027, 12, 31, 0, 0, 0, DateTimeKind.Unspecified), holiday.ValidTo);
+        Assert.True(holiday.IsOfficial);
+        Assert.False(holiday.IsOwn);
+    }
+
+    [Fact]
+    public void NewHoliday_ByDefault_IsOnlyOwn()
+    {
+        // Act
+        Holiday holiday = CreateHoliday();
+
+        // Assert
+        Assert.False(holiday.IsOfficial);
+        Assert.True(holiday.IsOwn);
     }
 
     [Fact]
@@ -141,6 +156,8 @@ public sealed class HolidayTests
         Assert.Equal(new DateTime(2020, 1, 7, 0, 0, 0, DateTimeKind.Unspecified), holiday.HolidayDate);
         Assert.True(holiday.IsYearly);
         Assert.Null(holiday.ValidTo);
+        Assert.False(holiday.IsOfficial);
+        Assert.True(holiday.IsOwn);
     }
 
     [Fact]
@@ -160,5 +177,7 @@ public sealed class HolidayTests
         Assert.Equal(new DateTime(2027, 5, 2, 0, 0, 0, DateTimeKind.Unspecified), copy.HolidayDate);
         Assert.False(copy.IsYearly);
         Assert.Equal(new DateTime(2027, 12, 31, 0, 0, 0, DateTimeKind.Unspecified), copy.ValidTo);
+        Assert.True(copy.IsOfficial);
+        Assert.False(copy.IsOwn);
     }
 }
