@@ -117,6 +117,11 @@ public sealed class SalaryOrder
     /// </summary>
     public SalaryOrder? RemovalOrder { get; set; }
 
+    /// <summary>
+    ///     თანამშრომლის სამუშაო კვირის დღეები (დანიშვნა)
+    /// </summary>
+    public ICollection<SalaryOrderWeekDay> SalaryOrderWeekDays { get; set; } = new List<SalaryOrderWeekDay>();
+
     public ICollection<SalaryPart> SalaryParts { get; set; } = new List<SalaryPart>();
 
     public ICollection<SalaryHeaderOrder> SalaryHeaderOrders { get; set; } = new List<SalaryHeaderOrder>();

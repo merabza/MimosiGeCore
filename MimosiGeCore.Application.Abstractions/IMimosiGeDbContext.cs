@@ -45,6 +45,7 @@ public interface IMimosiGeDbContext
     DbSet<SalaryLine> SalaryLines { get; }
     DbSet<SalaryLineDetail> SalaryLinesDetails { get; }
     DbSet<SalaryOrderNumber> SalaryOrderNumbers { get; }
+    DbSet<SalaryOrderWeekDay> SalaryOrderWeekDays { get; }
     DbSet<SalaryOrder> SalaryOrders { get; }
     DbSet<SalaryPartType> SalaryPartTypes { get; }
     DbSet<SalaryPart> SalaryParts { get; }
@@ -56,9 +57,6 @@ public interface IMimosiGeDbContext
     DbSet<TeacherSalaryScheme> TeacherSalarySchemes { get; }
     DbSet<LessonStartTime> LessonStartTimes { get; }
     DbSet<WeekDay> WeekDays { get; }
-    DbSet<WeekDaysOrderDay> WeekDaysOrderDays { get; }
-    DbSet<WeekDaysOrderNumber> WeekDaysOrderNumbers { get; }
-    DbSet<WeekDaysOrder> WeekDaysOrders { get; }
     DbSet<WorkHourGroup> WorkHourGroups { get; }
     DbSet<WorkHour> WorkHours { get; }
 }
