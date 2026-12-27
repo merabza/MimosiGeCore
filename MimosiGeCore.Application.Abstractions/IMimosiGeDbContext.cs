@@ -40,6 +40,8 @@ public interface IMimosiGeDbContext
     DbSet<Room> Rooms { get; }
     DbSet<RsCountry> RsCountries { get; }
     DbSet<RsQuoteType> RsQuoteTypes { get; }
+    DbSet<SalaryDayOrder> SalaryDayOrders { get; }
+    DbSet<SalaryDayOrderWeekDay> SalaryDayOrderWeekDays { get; }
     DbSet<SalaryHeader> SalaryHeaders { get; }
     DbSet<SalaryHeaderOrder> SalaryHeaderOrders { get; }
     DbSet<SalaryLine> SalaryLines { get; }

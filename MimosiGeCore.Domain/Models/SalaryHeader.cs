@@ -8,6 +8,11 @@ public sealed class SalaryHeader
     public int ShId { get; set; }
 
     /// <summary>
+    ///     რომელი თვის ხელფასია: თვის პირველი რიცხვი. გამოთვლა ამ თვით მუშაობს და არა დარიცხვის თარიღით (AppMimosiGe#15)
+    /// </summary>
+    public DateTime ShSalaryMonth { get; set; }
+
+    /// <summary>
     ///     დარიცხვის თარიღი
     /// </summary>
     public DateTime ShChargeDate { get; set; }
