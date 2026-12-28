@@ -72,6 +72,21 @@ public sealed class SalaryOrder
     public decimal? NetAmount { get; set; }
 
     /// <summary>
+    ///     სწავლის საფასურის ბრძანებაში: მოსწავლის კონტრაქტი (AppMimosiGe#14)
+    /// </summary>
+    public int? StudentContractId { get; set; }
+
+    /// <summary>
+    ///     სწავლის საფასურის ბრძანებაში: საფასურის რამდენ პროცენტს ფარავს ცენტრი (0–100)
+    /// </summary>
+    public decimal? FundingPercent { get; set; }
+
+    /// <summary>
+    ///     სწავლის საფასურის ბრძანებაში: ბოლო დღე, როცა ბრძანება მოქმედებს. ცარიელი: კონტრაქტის სასწავლო წლის ბოლომდე
+    /// </summary>
+    public DateTime? EndDate { get; set; }
+
+    /// <summary>
     ///     ორგანიზაცია: გამოცემისას კონფიგურაციიდან იწერება, რომ ბრძანება ყოველთვის ისე დაიბეჭდოს, როგორც გამოიცა
     /// </summary>
     public required string OrganizationName { get; set; }
@@ -109,6 +124,8 @@ public sealed class SalaryOrder
     public TeacherContract TeacherContract { get; set; } = null!;
 
     public SalaryPartType? SalaryPartType { get; set; }
+
+    public StudentContract? StudentContract { get; set; }
 
     public SalaryOrder? AssignmentOrder { get; set; }
 

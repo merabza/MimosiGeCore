@@ -13,5 +13,10 @@ public enum ESalaryOrderType
     /// <summary>
     ///     დანიშნული ხელფასის მოხსნა
     /// </summary>
-    Removal = 2
+    Removal = 2,
+
+    /// <summary>
+    ///     მოსწავლის სწავლის საფასურის დაკავება თანამშრომლის ხელფასიდან (AppMimosiGe#14)
+    /// </summary>
+    TuitionDeduction = 3
 }

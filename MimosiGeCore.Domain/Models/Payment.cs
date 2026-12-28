@@ -41,9 +41,16 @@ public sealed class Payment
     /// </summary>
     public int? BankTransactionId { get; set; }
 
+    /// <summary>
+    ///     უწყისი, რომლის გამოთვლამაც ეს გადახდა თანამშრომლის ხელფასიდან დააკავა (AppMimosiGe#14); სხვა გადახდას არ აქვს
+    /// </summary>
+    public int? SalaryHeaderId { get; set; }
+
     public BankAccount? BankAccount { get; set; }
 
     public BankTransaction? BankTransaction { get; set; }
+
+    public SalaryHeader? SalaryHeader { get; set; }
 
     public StudentContract StudentContract { get; set; } = null!;
 }
