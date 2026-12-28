@@ -75,6 +75,11 @@ public sealed class SalaryLine
     /// </summary>
     public decimal SaIndividualIncomeTax { get; set; }
 
+    /// <summary>
+    ///     დაუბეგრავი მინიმუმის ფარგლებში საშემოსავლოთი დაუბეგრავი თანხა (AppMimosiGe#17)
+    /// </summary>
+    public decimal SaTaxFreeAmount { get; set; }
+
     public RsQuoteType? RsQuoteType { get; set; }
 
     public ICollection<SalaryLineDetail> SalaryLinesDetails { get; set; } = new List<SalaryLineDetail>();

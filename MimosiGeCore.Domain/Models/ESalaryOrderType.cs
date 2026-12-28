@@ -18,5 +18,15 @@ public enum ESalaryOrderType
     /// <summary>
     ///     მოსწავლის სწავლის საფასურის დაკავება თანამშრომლის ხელფასიდან (AppMimosiGe#14)
     /// </summary>
-    TuitionDeduction = 3
+    TuitionDeduction = 3,
+
+    /// <summary>
+    ///     წლიური დაუბეგრავი მინიმუმის დაწესება (AppMimosiGe#17)
+    /// </summary>
+    TaxFreeMinimum = 4,
+
+    /// <summary>
+    ///     დაუბეგრავი მინიმუმის გაუქმება (AppMimosiGe#17)
+    /// </summary>
+    TaxFreeMinimumCancellation = 5
 }

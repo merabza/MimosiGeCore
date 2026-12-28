@@ -87,6 +87,11 @@ public sealed class SalaryOrder
     public DateTime? EndDate { get; set; }
 
     /// <summary>
+    ///     დაუბეგრავი მინიმუმის ბრძანებაში: წლის განმავლობაში რა თანხა არ იბეგრება საშემოსავლოთი (AppMimosiGe#17)
+    /// </summary>
+    public decimal? TaxFreeAmount { get; set; }
+
+    /// <summary>
     ///     ორგანიზაცია: გამოცემისას კონფიგურაციიდან იწერება, რომ ბრძანება ყოველთვის ისე დაიბეჭდოს, როგორც გამოიცა
     /// </summary>
     public required string OrganizationName { get; set; }
